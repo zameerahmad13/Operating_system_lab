@@ -1,0 +1,8 @@
+chmod +x file_name.txt
+
+chmod 775 file_name.txt
+
+	read: 4
+	write: 2
+	execute: 1
+____________________
